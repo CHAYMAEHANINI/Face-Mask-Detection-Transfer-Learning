@@ -1,0 +1,3 @@
+modele,precision,recall,mAP50,mAP50_95
+Transfer learning (COCO),0.886,0.798,0.855,0.573
+From scratch,0.675,0.544,0.666,0.423

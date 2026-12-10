@@ -1,0 +1,7 @@
+modele,classe,precision,recall,mAP50,mAP50_95
+Transfer learning (COCO),with_mask,0.935,0.900,0.944,0.648
+Transfer learning (COCO),without_mask,0.852,0.766,0.835,0.517
+Transfer learning (COCO),mask_weared_incorrect,0.776,0.600,0.674,0.482
+From scratch,with_mask,0.819,0.843,0.871,0.572
+From scratch,without_mask,0.590,0.601,0.610,0.339
+From scratch,mask_weared_incorrect,0.604,0.233,0.343,0.208
